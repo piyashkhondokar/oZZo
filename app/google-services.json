@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "390335187957",
+    "project_id": "ozzo-8c1cb",
+    "storage_bucket": "ozzo-8c1cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390335187957:android:e25fb273e7b68a35122ebc",
+        "android_client_info": {
+          "package_name": "com.example.ozzo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoGwlOvSdTGlxym0bZI6kd_XwrFGwywmk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
