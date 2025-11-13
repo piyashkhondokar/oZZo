@@ -1,6 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/main_nav">
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav"
+    app:startDestination="@id/startFragment">
 
+    <fragment
+        android:id="@+id/startFragment"
+        android:name="com.example.ozzo.StartFragment"
+        android:label="fragment_start"
+        tools:layout="@layout/fragment_start" >
+        <action
+            android:id="@+id/action_startFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_startFragment_to_regesterFragment"
+            app:destination="@id/regesterFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.ozzo.ui.login.LoginFragment"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_loginFragment_to_dashbordFragment"
+            app:destination="@id/dashbordFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/regesterFragment"
+        android:name="com.example.ozzo.RegesterFragment"
+        android:label="fragment_regester"
+        tools:layout="@layout/fragment_regester" >
+        <action
+            android:id="@+id/action_regesterFragment_to_dashbordFragment"
+            app:destination="@id/dashbordFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/dashbordFragment"
+        android:name="com.example.ozzo.DashbordFragment"
+        android:label="fragment_dashbord"
+        tools:layout="@layout/fragment_dashbord" />
 </navigation>
