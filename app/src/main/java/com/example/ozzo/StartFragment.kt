@@ -27,10 +27,10 @@ class StartFragment : Fragment() {
     }
 
     private fun setListener(){
-        binding.loginButton.setOnClickListener{
+        binding.loginBtn.setOnClickListener{
             findNavController().navigate(R.id.action_startFragment_to_loginFragment)
         }
-        binding.registerButton.setOnClickListener{
+        binding.registerBtn.setOnClickListener{
             findNavController().navigate(R.id.action_startFragment_to_regesterFragment)
         }
 

@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main_nav"
-    app:startDestination="@id/startFragment">
+    app:startDestination="@id/regesterFragment">
 
     <fragment
         android:id="@+id/startFragment"
@@ -28,7 +28,7 @@
     </fragment>
     <fragment
         android:id="@+id/regesterFragment"
-        android:name="com.example.ozzo.RegesterFragment"
+        android:name="com.example.ozzo.regentration.RegesterFragment"
         android:label="fragment_regester"
         tools:layout="@layout/fragment_regester" >
         <action
