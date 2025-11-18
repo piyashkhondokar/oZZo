@@ -9,13 +9,14 @@
     android:padding="16dp"
     tools:context=".StartFragment">
 
-    <ImageView
-        android:id="@+id/logo_image_view"
-        android:layout_width="150dp"
-        android:layout_height="150dp"
-        android:layout_gravity="center"
-        android:src="@mipmap/ic_launcher" />
-
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/animationView"
+        android:layout_width="256dp"
+        android:layout_height="256dp"
+        app:lottie_rawRes="@raw/ecom1"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:layout_gravity="center"/>
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -29,6 +30,7 @@
 
         android:id="@+id/register_btn"
         android:layout_width="match_parent"
+        android:backgroundTint="#95008BCC"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
         android:text="Register" />
